@@ -66,4 +66,4 @@ for i in range(RUNS):
 # Summary
 unique_outputs = len(set(outputs))
 print(f"Unique outputs: {unique_outputs}/{RUNS}")
-print("Deterministic across runs" if unique_outputs == 1 else "Not deterministic across runs")
+print("All outputs deterministic across runs" if unique_outputs == 1 else "Not deterministic across runs")
