@@ -6,10 +6,10 @@ REGION = "eu-west-2"
 MODEL_ID = "anthropic.claude-opus-4-6-v1"
 
 
-USER_PROMPT = "Give me 3 facts about the moon."
+USER_PROMPT = "What is the meaning of life?"
 
 # Limit output length
-MAX_TOKENS = 200
+MAX_TOKENS = 500
 
 # TEMPERATURE: 0.0 to 1.0.
 # Controls randomness directly.
