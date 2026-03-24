@@ -1,4 +1,4 @@
-# genai-determinism
+# Testing Generative AI Determinism
 
 Test whether GenAI model responses are deterministic when called repeatedly with the same prompt and settings.
 
